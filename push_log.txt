@@ -1,0 +1,5 @@
+remote: fatal: pack exceeds maximum allowed size (2.00 GiB)        
+error: remote unpack failed: index-pack failed
+To github.com:gitbito/webclients.git
+ ! [remote rejected]       main -> main (failed)
+error: failed to push some refs to 'github.com:gitbito/webclients.git'
